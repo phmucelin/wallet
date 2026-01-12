@@ -1,0 +1,15 @@
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/bin/Debug/net8.0/Wallet.Application.deps.json
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/bin/Debug/net8.0/Wallet.Application.dll
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/bin/Debug/net8.0/Wallet.Application.pdb
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/bin/Debug/net8.0/Wallet.Domain.dll
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/bin/Debug/net8.0/Wallet.Domain.pdb
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.csproj.AssemblyReference.cache
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.AssemblyInfoInputs.cache
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.AssemblyInfo.cs
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.csproj.CoreCompileInputs.cache
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.dll
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/refint/Wallet.Application.dll
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.pdb
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/ref/Wallet.Application.dll
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.csproj.CopyComplete

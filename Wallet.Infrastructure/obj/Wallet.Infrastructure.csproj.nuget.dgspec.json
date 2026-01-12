@@ -1,0 +1,192 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/Wallet.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/Users/pedromucelin/Desktop/Wallet/Wallet.Application/Wallet.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pedromucelin/Desktop/Wallet/Wallet.Application/Wallet.Application.csproj",
+        "projectName": "Wallet.Application",
+        "projectPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Application/Wallet.Application.csproj",
+        "packagesPath": "/Users/pedromucelin/.nuget/packages/",
+        "outputPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pedromucelin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/Wallet.Domain.csproj": {
+                "projectPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/Wallet.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.122/libexec/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/Wallet.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/Wallet.Domain.csproj",
+        "projectName": "Wallet.Domain",
+        "projectPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/Wallet.Domain.csproj",
+        "packagesPath": "/Users/pedromucelin/.nuget/packages/",
+        "outputPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pedromucelin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.122/libexec/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/Wallet.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/Wallet.Infrastructure.csproj",
+        "projectName": "Wallet.Infrastructure",
+        "projectPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/Wallet.Infrastructure.csproj",
+        "packagesPath": "/Users/pedromucelin/.nuget/packages/",
+        "outputPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pedromucelin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/pedromucelin/Desktop/Wallet/Wallet.Application/Wallet.Application.csproj": {
+                "projectPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Application/Wallet.Application.csproj"
+              },
+              "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/Wallet.Domain.csproj": {
+                "projectPath": "/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/Wallet.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.Relational": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.122/libexec/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
