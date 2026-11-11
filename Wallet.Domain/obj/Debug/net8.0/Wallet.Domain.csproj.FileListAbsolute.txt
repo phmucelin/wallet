@@ -9,3 +9,4 @@
 /Users/pedromucelin/Desktop/Wallet/Wallet.Domain/obj/Debug/net8.0/refint/Wallet.Domain.dll
 /Users/pedromucelin/Desktop/Wallet/Wallet.Domain/obj/Debug/net8.0/Wallet.Domain.pdb
 /Users/pedromucelin/Desktop/Wallet/Wallet.Domain/obj/Debug/net8.0/ref/Wallet.Domain.dll
+/Users/pedromucelin/Desktop/Wallet/Wallet.Domain/obj/Debug/net8.0/Wallet.Domain.sourcelink.json

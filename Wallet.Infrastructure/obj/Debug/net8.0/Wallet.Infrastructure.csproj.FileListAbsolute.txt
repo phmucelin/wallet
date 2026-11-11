@@ -15,3 +15,4 @@
 /Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/obj/Debug/net8.0/Wallet.Infrastructure.pdb
 /Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/obj/Debug/net8.0/ref/Wallet.Infrastructure.dll
 /Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/obj/Debug/net8.0/Wallet.Infrastructure.csproj.CopyComplete
+/Users/pedromucelin/Desktop/Wallet/Wallet.Infrastructure/obj/Debug/net8.0/Wallet.Infrastructure.sourcelink.json

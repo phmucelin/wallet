@@ -25,4 +25,14 @@ public class Wallet
         }
         Balance += amount;
     }
+
+    public void Withdraw(decimal amount)
+    {
+        if (amount <= 0)
+        {
+            throw new InvalidOperationException("Amount is invalid");
+        }
+
+        Balance -= amount;
+    }
 }

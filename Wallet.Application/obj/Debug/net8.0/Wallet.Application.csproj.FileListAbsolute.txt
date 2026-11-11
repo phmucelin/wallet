@@ -13,3 +13,4 @@
 /Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.pdb
 /Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/ref/Wallet.Application.dll
 /Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.csproj.CopyComplete
+/Users/pedromucelin/Desktop/Wallet/Wallet.Application/obj/Debug/net8.0/Wallet.Application.sourcelink.json
